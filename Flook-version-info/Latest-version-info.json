@@ -1,10 +1,10 @@
 {
-  "Version": "26.10.05.0",
-  "ReleaseDate": "2026-10-05T12:00:00Z",
+  "Version": "26.12.05.0",
+  "ReleaseDate": "2026-12-05T12:00:00Z",
   "MandatoryUpdate": true,
-  "ReleaseNotes": "• Feature Release: Streamlined, single-page Form F module introduced natively to optimize data entry.\n• Engine Performance: Significant rendering enhancements and application computing acceleration.\n• Stability and Infrastructure: Internal background patches deployed to guarantee structural fluidity.",
-  "Url32": "https://github.com/mhbagarwa/mhbagarwa/releases/download/oct05/Flook.pro.Setup.v26.10.05.exe",
-  "Url64": "https://github.com/mhbagarwa/mhbagarwa/releases/download/oct05/Flook.pro.Setup.v26.10.05.exe",
-  "FileName64": "Flook pro Setup v26.10.05.exe",
-  "FileName32": "Flook pro Setup v26.10.05.exe"
+  "ReleaseNotes": "• Feature Enhancement: Introduced a streamlined, single-page Form F module for faster and more efficient data entry.\n• Performance Optimization: Improved rendering speed, application responsiveness, and overall processing efficiency.\n• Stability & Refinement: Implemented background updates, bug fixes, and internal optimizations for a smoother and more reliable user experience.",
+  "Url32": "https://github.com/mhbagarwa/mhbagarwa/releases/download/V26.12.05/Flook.pro.Setup.v26.12.05.exe",
+  "Url64": "https://github.com/mhbagarwa/mhbagarwa/releases/download/V26.12.05/Flook.pro.Setup.v26.12.05.exe",
+  "FileName64": "Flook pro Setup v26.12.05.exe",
+  "FileName32": "Flook pro Setup v26.12.05.exe"
 }
